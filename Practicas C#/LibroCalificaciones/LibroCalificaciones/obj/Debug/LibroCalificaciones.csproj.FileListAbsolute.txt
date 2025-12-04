@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\LibroCalificaciones\LibroCalificaciones\bin\Debug\LibroCalificaciones.exe.config
+C:\Users\alans\OneDrive\Escritorio\LibroCalificaciones\LibroCalificaciones\bin\Debug\LibroCalificaciones.exe
+C:\Users\alans\OneDrive\Escritorio\LibroCalificaciones\LibroCalificaciones\bin\Debug\LibroCalificaciones.pdb
+C:\Users\alans\OneDrive\Escritorio\LibroCalificaciones\LibroCalificaciones\obj\Debug\LibroCalificaciones.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\LibroCalificaciones\LibroCalificaciones\obj\Debug\LibroCalificaciones.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\LibroCalificaciones\LibroCalificaciones\obj\Debug\LibroCalificaciones.exe
+C:\Users\alans\OneDrive\Escritorio\LibroCalificaciones\LibroCalificaciones\obj\Debug\LibroCalificaciones.pdb

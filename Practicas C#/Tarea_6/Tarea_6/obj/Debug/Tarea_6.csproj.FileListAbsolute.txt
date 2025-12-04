@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Tarea_6\Tarea_6\bin\Debug\Tarea_6.exe.config
+C:\Users\alans\OneDrive\Escritorio\Tarea_6\Tarea_6\bin\Debug\Tarea_6.exe
+C:\Users\alans\OneDrive\Escritorio\Tarea_6\Tarea_6\bin\Debug\Tarea_6.pdb
+C:\Users\alans\OneDrive\Escritorio\Tarea_6\Tarea_6\obj\Debug\Tarea_6.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Tarea_6\Tarea_6\obj\Debug\Tarea_6.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Tarea_6\Tarea_6\obj\Debug\Tarea_6.exe
+C:\Users\alans\OneDrive\Escritorio\Tarea_6\Tarea_6\obj\Debug\Tarea_6.pdb

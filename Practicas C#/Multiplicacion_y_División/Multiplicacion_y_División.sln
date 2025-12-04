@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Multiplicacion_y_División", "Multiplicacion_y_División\Multiplicacion_y_División.csproj", "{D3DA2FA2-951E-4840-B993-68B56909A5A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3DA2FA2-951E-4840-B993-68B56909A5A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3DA2FA2-951E-4840-B993-68B56909A5A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3DA2FA2-951E-4840-B993-68B56909A5A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3DA2FA2-951E-4840-B993-68B56909A5A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DED77447-0585-410D-8922-AA419205005B}
+	EndGlobalSection
+EndGlobal

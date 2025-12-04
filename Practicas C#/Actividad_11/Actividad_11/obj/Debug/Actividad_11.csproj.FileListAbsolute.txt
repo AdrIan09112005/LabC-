@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Actividad_11\Actividad_11\bin\Debug\Actividad_11.exe.config
+C:\Users\alans\OneDrive\Escritorio\Actividad_11\Actividad_11\bin\Debug\Actividad_11.exe
+C:\Users\alans\OneDrive\Escritorio\Actividad_11\Actividad_11\bin\Debug\Actividad_11.pdb
+C:\Users\alans\OneDrive\Escritorio\Actividad_11\Actividad_11\obj\Debug\Actividad_11.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Actividad_11\Actividad_11\obj\Debug\Actividad_11.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Actividad_11\Actividad_11\obj\Debug\Actividad_11.exe
+C:\Users\alans\OneDrive\Escritorio\Actividad_11\Actividad_11\obj\Debug\Actividad_11.pdb

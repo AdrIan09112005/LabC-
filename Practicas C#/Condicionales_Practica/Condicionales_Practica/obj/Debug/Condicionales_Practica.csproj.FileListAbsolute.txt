@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Condicionales_Practica\Condicionales_Practica\bin\Debug\Condicionales_Practica.exe.config
+C:\Users\alans\OneDrive\Escritorio\Condicionales_Practica\Condicionales_Practica\bin\Debug\Condicionales_Practica.exe
+C:\Users\alans\OneDrive\Escritorio\Condicionales_Practica\Condicionales_Practica\bin\Debug\Condicionales_Practica.pdb
+C:\Users\alans\OneDrive\Escritorio\Condicionales_Practica\Condicionales_Practica\obj\Debug\Condicionales_Practica.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Condicionales_Practica\Condicionales_Practica\obj\Debug\Condicionales_Practica.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Condicionales_Practica\Condicionales_Practica\obj\Debug\Condicionales_Practica.exe
+C:\Users\alans\OneDrive\Escritorio\Condicionales_Practica\Condicionales_Practica\obj\Debug\Condicionales_Practica.pdb

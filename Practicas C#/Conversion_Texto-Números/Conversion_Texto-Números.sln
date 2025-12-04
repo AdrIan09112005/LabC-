@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Conversion_Texto-Números", "Conversion_Texto-Números\Conversion_Texto-Números.csproj", "{B8D67BA4-6887-489A-B959-ED3CEE7660C0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B8D67BA4-6887-489A-B959-ED3CEE7660C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8D67BA4-6887-489A-B959-ED3CEE7660C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8D67BA4-6887-489A-B959-ED3CEE7660C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8D67BA4-6887-489A-B959-ED3CEE7660C0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F1F750B-0219-4DA4-9F35-FAC9CCE83849}
+	EndGlobalSection
+EndGlobal

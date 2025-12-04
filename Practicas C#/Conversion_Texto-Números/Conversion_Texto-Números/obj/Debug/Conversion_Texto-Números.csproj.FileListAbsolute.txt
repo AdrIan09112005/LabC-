@@ -1,0 +1,14 @@
+C:\Users\alans\OneDrive\Escritorio\Conversion_Texto-Números\Conversion_Texto-Números\bin\Debug\Conversion_Texto-Números.exe.config
+C:\Users\alans\OneDrive\Escritorio\Conversion_Texto-Números\Conversion_Texto-Números\bin\Debug\Conversion_Texto-Números.exe
+C:\Users\alans\OneDrive\Escritorio\Conversion_Texto-Números\Conversion_Texto-Números\bin\Debug\Conversion_Texto-Números.pdb
+C:\Users\alans\OneDrive\Escritorio\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.exe
+C:\Users\alans\OneDrive\Escritorio\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.pdb
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Conversion_Texto-Números\Conversion_Texto-Números\bin\Debug\Conversion_Texto-Números.exe.config
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Conversion_Texto-Números\Conversion_Texto-Números\bin\Debug\Conversion_Texto-Números.exe
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Conversion_Texto-Números\Conversion_Texto-Números\bin\Debug\Conversion_Texto-Números.pdb
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.exe
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Conversion_Texto-Números\Conversion_Texto-Números\obj\Debug\Conversion_Texto-Números.pdb

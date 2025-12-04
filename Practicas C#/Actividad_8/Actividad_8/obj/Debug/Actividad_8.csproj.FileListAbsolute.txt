@@ -1,0 +1,14 @@
+C:\Users\alans\OneDrive\Escritorio\Actividad_8\Actividad_8\obj\Debug\Actividad_8.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Actividad_8\Actividad_8\obj\Debug\Actividad_8.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Actividad_8\Actividad_8\bin\Debug\Actividad_8.exe.config
+C:\Users\alans\OneDrive\Escritorio\Actividad_8\Actividad_8\bin\Debug\Actividad_8.exe
+C:\Users\alans\OneDrive\Escritorio\Actividad_8\Actividad_8\bin\Debug\Actividad_8.pdb
+C:\Users\alans\OneDrive\Escritorio\Actividad_8\Actividad_8\obj\Debug\Actividad_8.exe
+C:\Users\alans\OneDrive\Escritorio\Actividad_8\Actividad_8\obj\Debug\Actividad_8.pdb
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Actividad_8\Actividad_8\bin\Debug\Actividad_8.exe.config
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Actividad_8\Actividad_8\bin\Debug\Actividad_8.exe
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Actividad_8\Actividad_8\bin\Debug\Actividad_8.pdb
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Actividad_8\Actividad_8\obj\Debug\Actividad_8.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Actividad_8\Actividad_8\obj\Debug\Actividad_8.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Actividad_8\Actividad_8\obj\Debug\Actividad_8.exe
+C:\Users\alans\OneDrive\Escritorio\Practicas C#\Actividad_8\Actividad_8\obj\Debug\Actividad_8.pdb

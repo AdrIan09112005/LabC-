@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Aseveración_Correcta-Tarea_5\Aseveración_Correcta-Tarea_5\bin\Debug\Aseveración_Correcta-Tarea_5.exe.config
+C:\Users\alans\OneDrive\Escritorio\Aseveración_Correcta-Tarea_5\Aseveración_Correcta-Tarea_5\bin\Debug\Aseveración_Correcta-Tarea_5.exe
+C:\Users\alans\OneDrive\Escritorio\Aseveración_Correcta-Tarea_5\Aseveración_Correcta-Tarea_5\bin\Debug\Aseveración_Correcta-Tarea_5.pdb
+C:\Users\alans\OneDrive\Escritorio\Aseveración_Correcta-Tarea_5\Aseveración_Correcta-Tarea_5\obj\Debug\Aseveración_Correcta-Tarea_5.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Aseveración_Correcta-Tarea_5\Aseveración_Correcta-Tarea_5\obj\Debug\Aseveración_Correcta-Tarea_5.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Aseveración_Correcta-Tarea_5\Aseveración_Correcta-Tarea_5\obj\Debug\Aseveración_Correcta-Tarea_5.exe
+C:\Users\alans\OneDrive\Escritorio\Aseveración_Correcta-Tarea_5\Aseveración_Correcta-Tarea_5\obj\Debug\Aseveración_Correcta-Tarea_5.pdb

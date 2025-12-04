@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\CONSTANTES\CONSTANTES\bin\Debug\CONSTANTES.exe.config
+C:\Users\alans\OneDrive\Escritorio\CONSTANTES\CONSTANTES\bin\Debug\CONSTANTES.exe
+C:\Users\alans\OneDrive\Escritorio\CONSTANTES\CONSTANTES\bin\Debug\CONSTANTES.pdb
+C:\Users\alans\OneDrive\Escritorio\CONSTANTES\CONSTANTES\obj\Debug\CONSTANTES.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\CONSTANTES\CONSTANTES\obj\Debug\CONSTANTES.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\CONSTANTES\CONSTANTES\obj\Debug\CONSTANTES.exe
+C:\Users\alans\OneDrive\Escritorio\CONSTANTES\CONSTANTES\obj\Debug\CONSTANTES.pdb

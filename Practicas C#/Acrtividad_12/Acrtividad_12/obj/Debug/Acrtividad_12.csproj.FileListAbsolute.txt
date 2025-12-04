@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Acrtividad_12\Acrtividad_12\bin\Debug\Acrtividad_12.exe.config
+C:\Users\alans\OneDrive\Escritorio\Acrtividad_12\Acrtividad_12\bin\Debug\Acrtividad_12.exe
+C:\Users\alans\OneDrive\Escritorio\Acrtividad_12\Acrtividad_12\bin\Debug\Acrtividad_12.pdb
+C:\Users\alans\OneDrive\Escritorio\Acrtividad_12\Acrtividad_12\obj\Debug\Acrtividad_12.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Acrtividad_12\Acrtividad_12\obj\Debug\Acrtividad_12.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Acrtividad_12\Acrtividad_12\obj\Debug\Acrtividad_12.exe
+C:\Users\alans\OneDrive\Escritorio\Acrtividad_12\Acrtividad_12\obj\Debug\Acrtividad_12.pdb

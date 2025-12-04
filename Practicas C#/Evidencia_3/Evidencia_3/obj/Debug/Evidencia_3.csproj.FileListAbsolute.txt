@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Evidencia_3\Evidencia_3\bin\Debug\Evidencia_3.exe.config
+C:\Users\alans\OneDrive\Escritorio\Evidencia_3\Evidencia_3\bin\Debug\Evidencia_3.exe
+C:\Users\alans\OneDrive\Escritorio\Evidencia_3\Evidencia_3\bin\Debug\Evidencia_3.pdb
+C:\Users\alans\OneDrive\Escritorio\Evidencia_3\Evidencia_3\obj\Debug\Evidencia_3.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Evidencia_3\Evidencia_3\obj\Debug\Evidencia_3.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Evidencia_3\Evidencia_3\obj\Debug\Evidencia_3.exe
+C:\Users\alans\OneDrive\Escritorio\Evidencia_3\Evidencia_3\obj\Debug\Evidencia_3.pdb

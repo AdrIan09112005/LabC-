@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Multiplicacion_y_División\Multiplicacion_y_División\bin\Debug\Multiplicacion_y_División.exe.config
+C:\Users\alans\OneDrive\Escritorio\Multiplicacion_y_División\Multiplicacion_y_División\bin\Debug\Multiplicacion_y_División.exe
+C:\Users\alans\OneDrive\Escritorio\Multiplicacion_y_División\Multiplicacion_y_División\bin\Debug\Multiplicacion_y_División.pdb
+C:\Users\alans\OneDrive\Escritorio\Multiplicacion_y_División\Multiplicacion_y_División\obj\Debug\Multiplicacion_y_División.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Multiplicacion_y_División\Multiplicacion_y_División\obj\Debug\Multiplicacion_y_División.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Multiplicacion_y_División\Multiplicacion_y_División\obj\Debug\Multiplicacion_y_División.exe
+C:\Users\alans\OneDrive\Escritorio\Multiplicacion_y_División\Multiplicacion_y_División\obj\Debug\Multiplicacion_y_División.pdb

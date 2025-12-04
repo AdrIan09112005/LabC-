@@ -1,0 +1,2 @@
+C:\Users\alans\OneDrive\Escritorio\Tarea_5\Tarea_5\obj\Debug\Tarea_5.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Tarea_5\Tarea_5\obj\Debug\Tarea_5.csproj.CoreCompileInputs.cache

@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Sintaxis_IV\Sintaxis_IV\bin\Debug\Sintaxis_IV.exe.config
+C:\Users\alans\OneDrive\Escritorio\Sintaxis_IV\Sintaxis_IV\bin\Debug\Sintaxis_IV.exe
+C:\Users\alans\OneDrive\Escritorio\Sintaxis_IV\Sintaxis_IV\bin\Debug\Sintaxis_IV.pdb
+C:\Users\alans\OneDrive\Escritorio\Sintaxis_IV\Sintaxis_IV\obj\Debug\Sintaxis_IV.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Sintaxis_IV\Sintaxis_IV\obj\Debug\Sintaxis_IV.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Sintaxis_IV\Sintaxis_IV\obj\Debug\Sintaxis_IV.exe
+C:\Users\alans\OneDrive\Escritorio\Sintaxis_IV\Sintaxis_IV\obj\Debug\Sintaxis_IV.pdb

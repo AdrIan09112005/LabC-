@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Ejercicios_Examen\Ejercicios_Examen\bin\Debug\Ejercicios_Examen.exe.config
+C:\Users\alans\OneDrive\Escritorio\Ejercicios_Examen\Ejercicios_Examen\bin\Debug\Ejercicios_Examen.exe
+C:\Users\alans\OneDrive\Escritorio\Ejercicios_Examen\Ejercicios_Examen\bin\Debug\Ejercicios_Examen.pdb
+C:\Users\alans\OneDrive\Escritorio\Ejercicios_Examen\Ejercicios_Examen\obj\Debug\Ejercicios_Examen.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Ejercicios_Examen\Ejercicios_Examen\obj\Debug\Ejercicios_Examen.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Ejercicios_Examen\Ejercicios_Examen\obj\Debug\Ejercicios_Examen.exe
+C:\Users\alans\OneDrive\Escritorio\Ejercicios_Examen\Ejercicios_Examen\obj\Debug\Ejercicios_Examen.pdb

@@ -1,0 +1,7 @@
+C:\Users\alans\OneDrive\Escritorio\Funciones2\Funciones2\bin\Debug\Funciones2.exe.config
+C:\Users\alans\OneDrive\Escritorio\Funciones2\Funciones2\bin\Debug\Funciones2.exe
+C:\Users\alans\OneDrive\Escritorio\Funciones2\Funciones2\bin\Debug\Funciones2.pdb
+C:\Users\alans\OneDrive\Escritorio\Funciones2\Funciones2\obj\Debug\Funciones2.csproj.AssemblyReference.cache
+C:\Users\alans\OneDrive\Escritorio\Funciones2\Funciones2\obj\Debug\Funciones2.csproj.CoreCompileInputs.cache
+C:\Users\alans\OneDrive\Escritorio\Funciones2\Funciones2\obj\Debug\Funciones2.exe
+C:\Users\alans\OneDrive\Escritorio\Funciones2\Funciones2\obj\Debug\Funciones2.pdb
